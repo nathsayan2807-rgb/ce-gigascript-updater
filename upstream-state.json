@@ -1,8 +1,8 @@
 {
   "upstream_url": "https://gist.githubusercontent.com/JeiHyun/8ec8b56c4f0006ee3aa0ea002a05a269/raw/LL%20Gigascript.user.js",
-  "upstream_version": "26.82.0",
-  "upstream_sha256": "9c84b8a34c1b251e8e8e12e72acf6685ca6f4abb0187d99d53999ddb676026be",
-  "checked_at_utc": "2026-12-19T19:52:37.771942+00:00",
+  "upstream_version": "26.84.0",
+  "upstream_sha256": "7f607a1c5b2b300c6ebe98d859ee61e52881e8b7e83efc2bf523d962fb83ec7c",
+  "checked_at_utc": "2026-12-20T14:53:41.653647+00:00",
   "generated_file": "dist/LL-Gigascript.user.js",
   "customization_policy": "authorized customizations only; cartel-ID restriction retained"
 }
